@@ -156,8 +156,8 @@ a:link, a:visited {
 }
 
 .icon_container {
-    display: "flex" !important;
-    justify-content: "space-between" !important;
+    display: flex !important;
+    justify-content: space-between !important;
 }
 
 a:link, a:visited {
